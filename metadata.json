@@ -1,0 +1,6 @@
+{
+  "name": "Animal Image Sorter",
+  "description": "Upload a photo, optionally ask a question, and identify which animal category it belongs to.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
